@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    /* Replace with your own image */
+    background-image: url("https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_747,q_65,w_1920/v1/clients/wyoming/WOT_shutterstock_40074295_0f62e949-1974-4526-8309-c6f5f520069a.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #333;
+}
+
+button {
+    padding: 12px 24px;
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#increment-btn {
+    background-color: #28a745;
+}
+
+#increment-btn:hover {
+    background-color: #218838;
+}
+
+#save-btn {
+    background-color: #007bff;
+}
+
+#save-btn:hover {
+    background-color: #0056b3;
+}
+
+#save-el {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
